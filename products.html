@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vriksha Furnitures</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=search" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Bootstrap Icons CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/footer-logo.png">
+    <style>
+        #about-hero {
+            height: 60vh;
+            background: url('./images/hero-bg-2.png') center/cover no-repeat;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.393);
+        }
+
+        .animate-text {
+            animation: fadeUp 1s ease forwards;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        #categories .btn {
+            border-radius: 20px;
+            padding: 6px 18px;
+            border: 1px solid #d9b382;
+            color: #4b3e2a;
+            font-weight: 500;
+            background: #fff;
+            transition: all 0.3s ease;
+        }
+
+        #categories .btn:hover,
+        #categories .active-tab {
+            background: #d9b382;
+            color: #fff;
+        }
+
+        .category-card {
+            background: #fff;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .category-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .category-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .category-card:hover img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header-section" id="Header">
+        <div class="header-container">
+            <div class="social-links">
+                <a href="https://www.facebook.com/profile.php?id=61581324482616" class="text-light me-3"><i
+                        class="bi bi-facebook " style="font-size: 25px;"></i></a>
+                <a href="https://www.instagram.com/vrikshafurnitures/" class="text-light me-3"><i
+                        class="bi bi-instagram " style="font-size: 25px;"></i></a>
+                <a href="https://www.youtube.com/channel/UCf-qKtDONfyVzEbBrjlbp5A" class="text-light me-3"><i
+                        class="bi bi-youtube" style="font-size: 25px;"></i></a>
+                <a href="https://www.linkedin.com/in/vriksha-furniture-362202387/" class="text-light me-3"><i
+                        class="bi bi-linkedin" style="font-size: 25px;"></i></a>
+            </div>
+            <div class="gmail">
+                <h2 class="fw-bold">Vriksha Furnitures&trade;</h2>
+            </div>
+            <!-- <div class="search-bar">
+                <input type="text" placeholder="Search Products">
+                <button class="search-btn"><span class="material-symbols-outlined">
+                        search
+                    </span></button>
+            </div> -->
+        </div>
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+            <div class="container">
+                <!-- Logo -->
+                <a class="navbar-brand fw-bold" href="index.html">
+                    <img src="./images/logo.png" alt="Brand Logo" width="100"><span
+                        style="color: #2E4D23; font-size: 18px; text-transform: uppercase;">Vriksha
+                        Furnitures&trade;</span>
+                </a>
+
+                <!-- Toggler for mobile -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navbar links -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="products.html">Our Products</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="gallery.html">Gallery</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact Us</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- Our Product Page -->
+    <section id="about-hero"
+        class="position-relative text-center text-light d-flex align-items-center justify-content-center">
+        <div class="hero-overlay"></div>
+        <div class="container" data-aos="fade-up">
+            <h1 class="display-3 fw-bold animate-text">Our <span style="color:#d8ae77;">Product</span></h1>
+            <p class="lead" style="font-size: 18px;">Discover our premium range of furniture designed for comfort,
+                durability, and elegance.
+            </p>
+            <h5 style="font-size: 16px;"><a href="index.html" style="text-decoration: none; color: #ffffff;">Home</a> >
+                Our Products</h5>
+        </div>
+    </section>
+    <!-- Categories Section -->
+    <section id="categories" class="bg-light" style="padding: 100px 0;">
+        <div class="container">
+
+            <!-- Heading -->
+            <div class="text-center mb-4" data-aos="fade-up">
+                <h2 class="fw-bold" style="color:#4b3e2a; font-size: 45px;">Explore <span style="color:#d9b382;">Best
+                        Seller
+                        Categories</span></h2>
+            </div>
+
+            <!-- Category Tabs -->
+            <div class="d-flex justify-content-center mb-4" data-aos="fade-up" style="padding-bottom: 10px;">
+                <button class="btn btn-sm mx-1 active-tab filter-btn" style="font-size: 16px;"
+                    data-filter="all">All</button>
+                <button class="btn btn-sm mx-2 active-tab filter-btn" style="font-size: 16px;"
+                    data-filter="Living Room Sectionals">Living Room Sectionals</button>
+                <button class="btn btn-sm mx-2 filter-btn" style="font-size: 16px;"
+                    data-filter="Office & Task Chairs">Office & Task Chairs</button>
+                <button class="btn btn-sm mx-2 filter-btn" style="font-size: 16px;"
+                    data-filter="Recliners & Accent Seating">Recliners & Accent Seating</button>
+                <button class="btn btn-sm mx-2 filter-btn" style="font-size: 16px;" data-filter="Mandir">Mandir</button>
+                <button class="btn btn-sm mx-2 filter-btn" style="font-size: 16px;"
+                    data-filter="Dining Set">Dining</button>
+                <button class="btn btn-sm mx-2 filter-btn" style="font-size: 16px;"
+                    data-filter="Clothing Set">Clothing</button>
+                <button class="btn btn-sm mx-2 filter-btn" style="font-size: 16px;" data-filter="Almira">Almira</button>
+                <button class="btn btn-sm mx-2 filter-btn" style="font-size: 16px;" data-filter="Shoe Rack">Shoe
+                    Rack</button>
+            </div>
+
+            <!-- Categories Grid -->
+            <div class="row g-4">
+
+                <!-- Furniture Category -->
+                <div class="col-6 col-md-4 col-lg-3 category-item" data-category="Office & Task Chairs">
+                    <div class="category-card rounded-3 shadow-sm">
+                        <img src="./images/2.png" alt="Dining Sets">
+                        <div class="p-3">
+                            <h6 class="fw-bold mb-1" style="font-size: 18px; padding-bottom: 5px;">Ergonomic Mesh
+                                High-Back Office Chair</h6>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3 category-item" data-category="Living Room Sectionals">
+                    <div class="category-card rounded-3 shadow-sm">
+                        <img src="./images/3.png" alt="Office Chairs">
+                        <div class="p-3">
+                            <h6 class="fw-bold mb-1" style="font-size: 18px; padding-bottom: 5px;">Modern L-Shape
+                                Sectional Sofa Set with Table and Stools</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mattresses Category -->
+                <div class="col-6 col-md-4 col-lg-3 category-item" data-category="Living Room Sectionals">
+                    <div class="category-card rounded-3 shadow-sm">
+                        <img src="./images/4.png" alt="Mattresses">
+                        <div class="p-3">
+                            <h6 class="fw-bold mb-1" style="font-size: 18px; padding-bottom: 5px;">Teal Sectional Sofa
+                                with Chaise Lounge</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Home Goods Category -->
+                <div class="col-6 col-md-4 col-lg-3 category-item" data-category="Living Room Sectionals">
+                    <div class="category-card rounded-3 shadow-sm">
+                        <img src="./images/5.png" alt="Coffee Tables">
+                        <div class="p-3">
+                            <h6 class="fw-bold mb-1" style="font-size: 18px; padding-bottom: 5px;">Brown Fabric
+                                Sectional Sofa Set with Table and Ottomans</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3 category-item" data-category="Living Room Sectionals">
+                    <div class="category-card rounded-3 shadow-sm">
+                        <img src="./images/6.png" alt="Sofa cum Beds">
+                        <div class="p-3">
+                            <h6 class="fw-bold mb-1" style="font-size: 18px; padding-bottom: 5px;">Channel-Tufted
+                                Sectional Sofa with Ottoman</h6>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 category-item" data-category="Recliners & Accent Seating">
+                    <div class="category-card rounded-3 shadow-sm">
+                        <img src="./images/1.png" alt="Sofa cum Beds">
+                        <div class="p-3">
+                            <h6 class="fw-bold mb-1" style="font-size: 18px; padding-bottom: 5px;">Plush Fabric Recliner
+                                Armchair (Grey)</h6>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 category-item" data-category="Office & Task Chairs">
+                    <div class="category-card rounded-3 shadow-sm">
+                        <img src="./images/7.png" alt="Sofa cum Beds">
+                        <div class="p-3">
+                            <h6 class="fw-bold mb-1" style="font-size: 18px; padding-bottom: 5px;">Executive High-Back
+                                Leather Office Chair</h6>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 category-item" data-category="Living Room Sectionals">
+                    <div class="category-card rounded-3 shadow-sm">
+                        <img src="./images/8.png" alt="Sofa cum Beds">
+                        <div class="p-3">
+                            <h6 class="fw-bold mb-1" style="font-size: 18px; padding-bottom: 5px;">Modern L-Shape
+                                Sectional Sofa Set with Table and Stools</h6>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 category-item" data-category="Mandir">
+                    <div class="category-card rounded-3 shadow-sm">
+                        <img src="./images/14.png" alt="Sofa cum Beds">
+                        <div class="p-3">
+                            <h6 class="fw-bold mb-1" style="font-size: 18px; padding-bottom: 5px;">Mandir With Doors
+                            </h6>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 category-item" data-category="Mandir">
+                    <div class="category-card rounded-3 shadow-sm">
+                        <img src="./images/15.png" alt="Sofa cum Beds">
+                        <div class="p-3">
+                            <h6 class="fw-bold mb-1" style="font-size: 18px; padding-bottom: 5px;">White LED Mandir</h6>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 category-item" data-category="Mandir">
+                    <div class="category-card rounded-3 shadow-sm">
+                        <img src="./images/16.png" alt="Sofa cum Beds">
+                        <div class="p-3">
+                            <h6 class="fw-bold mb-1" style="font-size: 18px; padding-bottom: 5px;">Wooden Pooja Mandir
+                            </h6>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 category-item" data-category="Mandir">
+                    <div class="category-card rounded-3 shadow-sm">
+                        <img src="./images/17.png" alt="Sofa cum Beds">
+                        <div class="p-3">
+                            <h6 class="fw-bold mb-1" style="font-size: 18px; padding-bottom: 5px;">Jaali LED Mandir</h6>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 category-item" data-category="Dining Set">
+                    <div class="category-card rounded-3 shadow-sm">
+                        <img src="./images/18.png" alt="Sofa cum Beds">
+                        <div class="p-3">
+                            <h6 class="fw-bold mb-1" style="font-size: 18px; padding-bottom: 5px;">Marble Top Dining Set
+                            </h6>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 category-item" data-category="Dining Set">
+                    <div class="category-card rounded-3 shadow-sm">
+                        <img src="./images/19.png" alt="Sofa cum Beds">
+                        <div class="p-3">
+                            <h6 class="fw-bold mb-1" style="font-size: 18px; padding-bottom: 5px;">Compact Dining Set
+                            </h6>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 category-item" data-category="Dining Set">
+                    <div class="category-card rounded-3 shadow-sm">
+                        <img src="./images/20.png" alt="Sofa cum Beds">
+                        <div class="p-3">
+                            <h6 class="fw-bold mb-1" style="font-size: 18px; padding-bottom: 5px;">6-Seater Dining Set
+                            </h6>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 category-item" data-category="Dining Set">
+                    <div class="category-card rounded-3 shadow-sm">
+                        <img src="./images/21.png" alt="Sofa cum Beds">
+                        <div class="p-3">
+                            <h6 class="fw-bold mb-1" style="font-size: 18px; padding-bottom: 5px;">4-Seater Dining Set
+                            </h6>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 category-item" data-category="Dining Set">
+                    <div class="category-card rounded-3 shadow-sm">
+                        <img src="./images/22.png" alt="Sofa cum Beds">
+                        <div class="p-3">
+                            <h6 class="fw-bold mb-1" style="font-size: 18px; padding-bottom: 5px;">Luxury Dining Set
+                            </h6>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 category-item" data-category="Clothing Set">
+                    <div class="category-card rounded-3 shadow-sm">
+                        <img src="./images/23.png" alt="Sofa cum Beds">
+                        <div class="p-3">
+                            <h6 class="fw-bold mb-1" style="font-size: 18px; padding-bottom: 5px;">Clothes Drying Rack
+                            </h6>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 category-item" data-category="Clothing Set">
+                    <div class="category-card rounded-3 shadow-sm">
+                        <img src="./images/24.png" alt="Sofa cum Beds">
+                        <div class="p-3">
+                            <h6 class="fw-bold mb-1" style="font-size: 18px; padding-bottom: 5px;">Ironing Board</h6>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 category-item" data-category="Almira">
+                    <div class="category-card rounded-3 shadow-sm">
+                        <img src="./images/25.png" alt="Sofa cum Beds">
+                        <div class="p-3">
+                            <h6 class="fw-bold mb-1" style="font-size: 18px; padding-bottom: 5px;">Plastic Cabinet</h6>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 category-item" data-category="Shoe Rack">
+                    <div class="category-card rounded-3 shadow-sm">
+                        <img src="./images/26.png" alt="Sofa cum Beds">
+                        <div class="p-3">
+                            <h6 class="fw-bold mb-1" style="font-size: 18px; padding-bottom: 5px;">Shoe Rack</h6>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+    </section>
+    <!-- Product Carousel Section -->
+    <section class="bg-light" id="products" style="padding: 100px 0; border: 1px solid #aaaaaa5b;">
+        <div class="container">
+            <h2 class="fw-bold text-center mb-4" style="color:#4b3e2a; font-size: 45px;">Our Products</h2>
+            <p class="text-muted text-center mb-5" style="font-size: 18px;">Explore our range of premium furniture
+                designed for comfort and
+                style.</p>
+
+            <!-- Swiper Carousel -->
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <!-- Product 1 -->
+                    <div class="swiper-slide">
+                        <div class="card border-0 shadow-sm" style="padding: 25px;">
+                            <img src="./images/3.png" class="card-img-top" alt="Sofa">
+                            <div class="card-body text-center">
+                                <h5 class="card-title" style="font-size: 24px;">Modern L-Shape Sectional Sofa Set with
+                                    Table and Stools</h5>
+                                <a href="contact.html" class="btn btn-outline-dark btn-sm" style="font-size: 20px;">Buy
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="swiper-slide">
+                        <div class="card border-0 shadow-sm" style="padding: 25px;">
+                            <img src="./images/1.png" class="card-img-top" alt="Bed">
+                            <div class="card-body text-center">
+                                <h5 class="card-title" style="font-size: 24px;">Plush Fabric Recliner Armchair (Grey)
+                                </h5>
+                                <a href="contact.html" class="btn btn-outline-dark btn-sm" style="font-size: 20px;">Buy
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="swiper-slide">
+                        <div class="card border-0 shadow-sm" style="padding: 25px;">
+                            <img src="./images/2.png" class="card-img-top" alt="Dining Table">
+                            <div class="card-body text-center">
+                                <h5 class="card-title" style="font-size: 24px;">Ergonomic Mesh High-Back Office Chair
+                                </h5>
+                                <a href="contact.html" class="btn btn-outline-dark btn-sm" style="font-size: 20px;">Buy
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="swiper-slide">
+                        <div class="card border-0 shadow-sm" style="padding: 25px;">
+                            <img src="./images/4.png" class="card-img-top" alt="Dining Table">
+                            <div class="card-body text-center">
+                                <h5 class="card-title" style="font-size: 24px;"> Teal Sectional Sofa with Chaise Lounge
+                                </h5>
+                                <a href="contact.html" class="btn btn-outline-dark btn-sm" style="font-size: 20px;">Buy
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="swiper-slide">
+                        <div class="card border-0 shadow-sm" style="padding: 25px;">
+                            <img src="./images/5.png" class="card-img-top" alt="Dining Table">
+                            <div class="card-body text-center">
+                                <h5 class="card-title" style="font-size: 24px;">Brown Fabric Sectional Sofa Set with
+                                    Table and Ottomans</h5>
+                                <a href="contact.html" class="btn btn-outline-dark btn-sm" style="font-size: 20px;">Buy
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="swiper-slide">
+                        <div class="card border-0 shadow-sm" style="padding: 25px;">
+                            <img src="./images/6.png" class="card-img-top" alt="Dining Table">
+                            <div class="card-body text-center">
+                                <h5 class="card-title" style="font-size: 24px;">Channel-Tufted Sectional Sofa with
+                                    Ottoman</h5>
+                                <a href="contact.html" class="btn btn-outline-dark btn-sm" style="font-size: 20px;">Buy
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="swiper-slide">
+                        <div class="card border-0 shadow-sm" style="padding: 25px;">
+                            <img src="./images/7.png" class="card-img-top" alt="Dining Table">
+                            <div class="card-body text-center">
+                                <h5 class="card-title" style="font-size: 24px;">Executive High-Back Leather Office Chair
+                                </h5>
+                                <a href="contact.html" class="btn btn-outline-dark btn-sm" style="font-size: 20px;">Buy
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="swiper-slide">
+                        <div class="card border-0 shadow-sm" style="padding: 25px;">
+                            <img src="./images/14.png" class="card-img-top" alt="Dining Table">
+                            <div class="card-body text-center">
+                                <h5 class="card-title" style="font-size: 24px;">Mandir with Doors</h5>
+                                <a href="contact.html" class="btn btn-outline-dark btn-sm" style="font-size: 20px;">Buy
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="swiper-slide">
+                        <div class="card border-0 shadow-sm" style="padding: 25px;">
+                            <img src="./images/15.png" class="card-img-top" alt="Dining Table">
+                            <div class="card-body text-center">
+                                <h5 class="card-title" style="font-size: 24px;">White LED Mandir</h5>
+                                <a href="contact.html" class="btn btn-outline-dark btn-sm" style="font-size: 20px;">Buy
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="swiper-slide">
+                        <div class="card border-0 shadow-sm" style="padding: 25px;">
+                            <img src="./images/16.png" class="card-img-top" alt="Dining Table">
+                            <div class="card-body text-center">
+                                <h5 class="card-title" style="font-size: 24px;">Wooden Pooja Mandir</h5>
+                                <a href="contact.html" class="btn btn-outline-dark btn-sm" style="font-size: 20px;">Buy
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="swiper-slide">
+                        <div class="card border-0 shadow-sm" style="padding: 25px;">
+                            <img src="./images/17.png" class="card-img-top" alt="Dining Table">
+                            <div class="card-body text-center">
+                                <h5 class="card-title" style="font-size: 24px;">Jaali LED Mandir</h5>
+                                <a href="contact.html" class="btn btn-outline-dark btn-sm" style="font-size: 20px;">Buy
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="swiper-slide">
+                        <div class="card border-0 shadow-sm" style="padding: 25px;">
+                            <img src="./images/18.png" class="card-img-top" alt="Dining Table">
+                            <div class="card-body text-center">
+                                <h5 class="card-title" style="font-size: 24px;">Marble Top Dining Set</h5>
+                                <a href="contact.html" class="btn btn-outline-dark btn-sm" style="font-size: 20px;">Buy
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="swiper-slide">
+                        <div class="card border-0 shadow-sm" style="padding: 25px;">
+                            <img src="./images/19.png" class="card-img-top" alt="Dining Table">
+                            <div class="card-body text-center">
+                                <h5 class="card-title" style="font-size: 24px;">Compact Dining Set</h5>
+                                <a href="contact.html" class="btn btn-outline-dark btn-sm" style="font-size: 20px;">Buy
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="swiper-slide">
+                        <div class="card border-0 shadow-sm" style="padding: 25px;">
+                            <img src="./images/20.png" class="card-img-top" alt="Dining Table">
+                            <div class="card-body text-center">
+                                <h5 class="card-title" style="font-size: 24px;">6-Seater Dining Set</h5>
+                                <a href="contact.html" class="btn btn-outline-dark btn-sm" style="font-size: 20px;">Buy
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="swiper-slide">
+                        <div class="card border-0 shadow-sm" style="padding: 25px;">
+                            <img src="./images/21.png" class="card-img-top" alt="Dining Table">
+                            <div class="card-body text-center">
+                                <h5 class="card-title" style="font-size: 24px;">4-Seater Dining Set</h5>
+                                <a href="contact.html" class="btn btn-outline-dark btn-sm" style="font-size: 20px;">Buy
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="swiper-slide">
+                        <div class="card border-0 shadow-sm" style="padding: 25px;">
+                            <img src="./images/22.png" class="card-img-top" alt="Dining Table">
+                            <div class="card-body text-center">
+                                <h5 class="card-title" style="font-size: 24px;">Luxury Dining Set</h5>
+                                <a href="contact.html" class="btn btn-outline-dark btn-sm" style="font-size: 20px;">Buy
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="swiper-slide">
+                        <div class="card border-0 shadow-sm" style="padding: 25px;">
+                            <img src="./images/23.png" class="card-img-top" alt="Dining Table">
+                            <div class="card-body text-center">
+                                <h5 class="card-title" style="font-size: 24px;">Clothes Drying Rack</h5>
+                                <a href="contact.html" class="btn btn-outline-dark btn-sm" style="font-size: 20px;">Buy
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="swiper-slide">
+                        <div class="card border-0 shadow-sm" style="padding: 25px;">
+                            <img src="./images/24.png" class="card-img-top" alt="Dining Table">
+                            <div class="card-body text-center">
+                                <h5 class="card-title" style="font-size: 24px;">Ironing Board</h5>
+                                <a href="contact.html" class="btn btn-outline-dark btn-sm" style="font-size: 20px;">Buy
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="swiper-slide">
+                        <div class="card border-0 shadow-sm" style="padding: 25px;">
+                            <img src="./images/25.png" class="card-img-top" alt="Dining Table">
+                            <div class="card-body text-center">
+                                <h5 class="card-title" style="font-size: 24px;">Plastic Cabinet</h5>
+                                <a href="contact.html" class="btn btn-outline-dark btn-sm" style="font-size: 20px;">Buy
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="swiper-slide">
+                        <div class="card border-0 shadow-sm" style="padding: 25px;">
+                            <img src="./images/26.png" class="card-img-top" alt="Dining Table">
+                            <div class="card-body text-center">
+                                <h5 class="card-title" style="font-size: 24px;">Shoe Rack</h5>
+                                <a href="contact.html" class="btn btn-outline-dark btn-sm" style="font-size: 20px;">Buy
+                                    Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Add more products here -->
+                </div>
+
+                <!-- Navigation arrows -->
+                <div class="swiper-button-next" style="color: #6b4d1f;"></div>
+                <div class="swiper-button-prev" style="color: #6b4d1f;"></div>
+            </div>
+        </div>
+    </section>
+    <footer class="text-light pt-5 pb-4" style="background-color: #6b4d1f;">
+        <div class="container">
+            <div class="row">
+                <!-- Column 1: About -->
+                <div class="col-12 col-md-3 mb-4">
+                    <img src="./images/footer-logo.png" alt="logo" width="90" style="padding-bottom: 10px;">
+                    <p style="font-size:14px; line-height: 1.8;">
+                        We bring premium furniture and home decor to your doorstep. Quality, style, and comfort combined
+                        for every home. Vriksha Furniture operates under the umbrella of Sweety and Ajay Legacy Pvt.
+                        Ltd., ensuring professional standards, strong values, and a customer-first approach.
+                    </p>
+                    <div class="d-flex mt-5 gap-3">
+                        <a href="https://www.facebook.com/profile.php?id=61581324482616" class="text-light me-3"><i
+                                class="bi bi-facebook " style="font-size: 25px;"></i></a>
+                        <a href="https://www.instagram.com/vrikshafurnitures/" class="text-light me-3"><i
+                                class="bi bi-instagram " style="font-size: 25px;"></i></a>
+                        <a href="https://www.youtube.com/channel/UCf-qKtDONfyVzEbBrjlbp5A" class="text-light me-3"><i
+                                class="bi bi-youtube" style="font-size: 25px;"></i></a>
+                        <a href="https://www.linkedin.com/in/vriksha-furniture-362202387/" class="text-light me-3"><i
+                                class="bi bi-linkedin" style="font-size: 25px;"></i></a>
+                    </div>
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div class="col-6 col-md-3 mb-4">
+                    <h5 class="fw-bold mb-3" style="font-size: 20px;">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-light text-decoration-none footer-link"
+                                style="font-size: 16px; display: inline-block; padding-bottom: 10px;">Home</a></li>
+                        <li><a href="about.html" class="text-light text-decoration-none footer-link"
+                                style="font-size: 16px; display: inline-block; padding-bottom: 10px;">About Us</a></li>
+                        <li><a href="products.html" class="text-light text-decoration-none footer-link"
+                                style="font-size: 16px; display: inline-block; padding-bottom: 10px;">Our Products</a>
+                        </li>
+                        <li><a href="gallery.html" class="text-light text-decoration-none footer-link"
+                                style="font-size: 16px; display: inline-block; padding-bottom: 10px;">Gallery</a></li>
+                        <li><a href="contact.html" class="text-light text-decoration-none footer-link"
+                                style="font-size: 16px; display: inline-block; padding-bottom: 10px;">Contact Us</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Customer Service -->
+                <div class="col-6 col-md-3 mb-4">
+                    <h5 class="fw-bold mb-3" style="font-size: 20px;">Customer Service</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-light text-decoration-none footer-link"
+                                style="font-size: 16px; display: inline-block; padding-bottom: 10px;">Shipping &
+                                Delivery</a></li>
+                        <li><a href="#" class="text-light text-decoration-none footer-link"
+                                style="font-size: 16px; display: inline-block; padding-bottom: 10px;">Returns &
+                                Exchanges</a></li>
+                        <li><a href="#" class="text-light text-decoration-none footer-link"
+                                style="font-size: 16px; display: inline-block; padding-bottom: 10px;">Warranty</a></li>
+                        <li><a href="#" class="text-light text-decoration-none footer-link"
+                                style="font-size: 16px; display: inline-block; padding-bottom: 10px;">Privacy Policy</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Contact -->
+                <div class="col-12 col-md-3 mb-4">
+                    <h5 class="fw-bold mb-3" style="font-size: 20px;">Contact Us</h5>
+                    <p style="font-size:14px;"><i class="bi bi-geo-alt me-2" style="font-size: 18px;"></i>Vriksha
+                        Furnitures, Main Road Barwadda, Near New D.C. Office, Opposite Canara Bank, Dhanbad, Jharkhand</p>
+                    <p style="font-size:14px;"><i class="bi bi-telephone me-2" style="font-size: 18px;"></i>+91
+                        9122855948, +91 9304866857</p>
+                    <p style="font-size:14px;"><i class="bi bi-envelope me-2"
+                            style="font-size: 18px;"></i>vrikshafurniture@gmail.com</p>
+                </div>
+            </div>
+
+            <hr class="border-secondary">
+            <div class="text-center pt-3" style="font-size:14px;">
+                © 2025 Vriksha Furniture, SweetyAnd Ajay Legacy Pvt. Ltd. | All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+
+        // Counter animation
+        const counters = document.querySelectorAll('.counter');
+        const speed = 100;
+
+        const animateCounters = () => {
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                const count = +counter.innerText;
+                const increment = target / speed;
+
+                if (count < target) {
+                    counter.innerText = Math.ceil(count + increment);
+                    setTimeout(animateCounters, 30);
+                } else {
+                    counter.innerText = target;
+                }
+            });
+        };
+
+        window.addEventListener('scroll', () => {
+            const factsSection = document.querySelector('#about-facts');
+            const sectionTop = factsSection.offsetTop;
+            const sectionHeight = factsSection.offsetHeight;
+            const scrollPos = window.scrollY + window.innerHeight;
+
+            if (scrollPos > sectionTop + sectionHeight / 4) {
+                animateCounters();
+            }
+        }, { once: true });
+    </script>
+    <!-- Counter Section script -->
+    <script>
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const categoryItems = document.querySelectorAll('.category-item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class
+                filterBtns.forEach(b => b.classList.remove('active-tab'));
+                btn.classList.add('active-tab');
+
+                const filter = btn.getAttribute('data-filter');
+
+                categoryItems.forEach(item => {
+                    if (filter === "all" || item.getAttribute('data-category') === filter) {
+                        item.style.display = "block";
+                    } else {
+                        item.style.display = "none";
+                    }
+                });
+            });
+        });
+
+    </script>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            loop: true, // keeps it continuous
+            autoplay: {
+                delay: 1000, // 1 seconds per slide
+                disableOnInteraction: false, // keeps autoplay running after manual swipe
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+            slidesPerView: 3, // show 3 products at once
+            spaceBetween: 20, // spacing between slides
+            breakpoints: {
+                0: { slidesPerView: 1 },
+                768: { slidesPerView: 2 },
+                1024: { slidesPerView: 3 },
+            },
+        });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        window.addEventListener('scroll', function () {
+            const navbar = document.querySelector('.navbar');
+            navbar.classList.toggle('scrolled', window.scrollY > 50);
+        });
+        AOS.init();
+    </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const counters = document.querySelectorAll(".counter");
+            const speed = 200;
+
+            const animateCounters = () => {
+                counters.forEach(counter => {
+                    const updateCount = () => {
+                        const target = +counter.getAttribute("data-target");
+                        const count = +counter.innerText;
+                        const increment = Math.ceil(target / speed);
+
+                        if (count < target) {
+                            counter.innerText = count + increment;
+                            setTimeout(updateCount, 30);
+                        } else {
+                            counter.innerText = target;
+                        }
+                    };
+                    updateCount();
+                });
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        animateCounters();
+                        observer.disconnect();
+                    }
+                });
+            }, { threshold: 0.5 });
+
+            observer.observe(document.querySelector(".counter-card"));
+        });
+    </script>
+</body>
+
+</html>
